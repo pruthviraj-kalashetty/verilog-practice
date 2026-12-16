@@ -151,7 +151,7 @@ module elevator_controller_tb;
             $display("FAIL: Elevator did not reach Floor 1");
         end
 
-                // Test: Move from Floor 1 to Floor 2, then return to Floor 1
+        // Test: Move from Floor 1 to Floor 2, then return to Floor 1
         @(negedge clk);
         floor_request = 2'b10;
 

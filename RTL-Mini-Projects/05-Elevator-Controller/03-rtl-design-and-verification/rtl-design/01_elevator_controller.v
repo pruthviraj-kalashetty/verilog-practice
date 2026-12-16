@@ -1,4 +1,5 @@
 `timescale 1ns/1ps
+
 // Elevator Controller
 module elevator_controller(
 
@@ -223,7 +224,7 @@ always @(*) begin
         end
 
         default: begin
-            // Keep all control signals inactive
+        // Keep all control signals inactive
         end
 
     endcase
